@@ -7,6 +7,9 @@ Reusable, well-documented skills for DeepSeek Harness agents working on GCAT pro
 ### API Integration & Planning
 - **[api-research-and-planning](./skills/api-research-and-planning/)** - Comprehensive workflow for researching, analyzing, and planning API integrations
 
+### Research & Web Search
+- **[omniroute-search](./skills/omniroute-search/)** - Live web search through the GCAT OmniRoute API (`POST https://api.gcat.ir/v1/search`), with citable sources and a key read from `OMNIROUTE_API_KEY`
+
 ## 🚀 Quick Start
 
 Each skill is organized in its own directory with:
@@ -49,5 +52,5 @@ See `templates/SKILL-TEMPLATE.md` for the standard structure.
 
 ---
 
-**Last Updated:** 2026-12-04  
+**Last Updated:** 2026-12-09  
 **Maintainers:** G-CAT-Devs Team
